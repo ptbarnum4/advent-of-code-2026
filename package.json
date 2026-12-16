@@ -10,6 +10,8 @@
     "dev": "node --watch --stack-size=8096 -r ts-node/register index.ts",
     "reset-all": "node -r ts-node/register ./scripts/_reset-all.ts",
     "add-tests": "node -r ts-node/register ./scripts/createTests.ts",
+    "readme": "node scripts/readme.ts",
+    "site": "node scripts/site.ts",
     "lint": "eslint . --fix"
   },
   "type": "module",

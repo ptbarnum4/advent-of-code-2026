@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Advent of Code progress",
+  "description": "Single source of truth for the GitHub Pages site and the README badges (npm run readme).",
+  "type": "object",
+  "required": ["year", "links", "days"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "year": { "type": "integer", "minimum": 2015 },
+    "language": { "type": "string", "description": "Shown in the site's subtitle." },
+    "links": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["github", "aoc"],
+      "properties": {
+        "site": { "type": "string", "format": "uri", "description": "Published GitHub Pages URL." },
+        "github": { "type": "string", "format": "uri" },
+        "leaderboard": {
+          "type": "string",
+          "format": "uri",
+          "description": "Private leaderboard URL."
+        },
+        "aoc": {
+          "type": "string",
+          "format": "uri",
+          "description": "This year's Advent of Code page."
+        }
+      }
+    },
+    "days": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 25,
+      "items": { "$ref": "#/$defs/day" }
+    }
+  },
+  "$defs": {
+    "day": {
+      "type": "object",
+      "required": ["day"],
+      "additionalProperties": false,
+      "properties": {
+        "day": { "type": "integer", "minimum": 1, "maximum": 25 },
+        "title": { "type": "string", "description": "Puzzle name, without the \"Day N:\" prefix." },
+        "tags": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Short technique tags, e.g. \"grid\", \"bfs\", \"dp\"."
+        },
+        "part1": { "$ref": "#/$defs/part" },
+        "part2": { "$ref": "#/$defs/part" }
+      }
+    },
+    "part": {
+      "description": "null (or omitted) = not solved yet. An object = solved.",
+      "oneOf": [
+        { "type": "null" },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "solved": {
+              "type": "string",
+              "description": "When it was solved: \"2026-12-03\" or \"2026-12-03T06:12\" (local time).",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}(T\\d{2}:\\d{2}(:\\d{2})?(Z|[+-]\\d{2}:\\d{2})?)?$"
+            },
+            "answer": {
+              "type": ["string", "number"],
+              "description": "Shown behind a click-to-reveal spoiler on the site."
+            }
+          }
+        }
+      ]
+    }
+  }
+}

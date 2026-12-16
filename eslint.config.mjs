@@ -78,5 +78,13 @@ export default [
       '@typescript-eslint/no-explicit-any': 'error',
       '@typescript-eslint/no-unused-expressions': 0
     }
+  },
+  {
+    // The Pages site is plain browser JS, outside tsconfig.
+    files: ['site/**/*.js'],
+    languageOptions: {
+      parserOptions: { project: null },
+      globals: { ...Globals.browser }
+    }
   }
 ];

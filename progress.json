@@ -1,0 +1,25 @@
+{
+  "$schema": "./progress.schema.json",
+  "year": 2026,
+  "language": "TypeScript",
+  "links": {
+    "site": "https://ptbarnum4.github.io/advent-of-code-2026/",
+    "github": "https://github.com/ptbarnum4/advent-of-code-2026",
+    "leaderboard": "https://adventofcode.com/2026/leaderboard/private/view/808675",
+    "aoc": "https://adventofcode.com/2026"
+  },
+  "days": [
+    { "day": 1, "title": "", "tags": [], "part1": null, "part2": null },
+    { "day": 2, "title": "", "tags": [], "part1": null, "part2": null },
+    { "day": 3, "title": "", "tags": [], "part1": null, "part2": null },
+    { "day": 4, "title": "", "tags": [], "part1": null, "part2": null },
+    { "day": 5, "title": "", "tags": [], "part1": null, "part2": null },
+    { "day": 6, "title": "", "tags": [], "part1": null, "part2": null },
+    { "day": 7, "title": "", "tags": [], "part1": null, "part2": null },
+    { "day": 8, "title": "", "tags": [], "part1": null, "part2": null },
+    { "day": 9, "title": "", "tags": [], "part1": null, "part2": null },
+    { "day": 10, "title": "", "tags": [], "part1": null, "part2": null },
+    { "day": 11, "title": "", "tags": [], "part1": null, "part2": null },
+    { "day": 12, "title": "", "tags": [], "part1": null, "part2": null }
+  ]
+}
