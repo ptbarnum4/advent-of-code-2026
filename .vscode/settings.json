@@ -1,0 +1,13 @@
+{
+  "github.copilot.enable": {
+    "*": false,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false,
+    "csharp": true,
+    "javascript": false
+  },
+  "cSpell.words": [
+    "joltage"
+  ]
+}
