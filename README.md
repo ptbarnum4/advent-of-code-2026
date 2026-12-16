@@ -1,4 +1,6 @@
-<h1 align='center' id='advent-of-code-2026'>Advent of Code 2026</h1>
+<h1 align='center' id='advent-of-code-2026'>
+  Advent of Code 2026
+</h1>
 
 <p align='center'>
   <a href='https://adventofcode.com' target='_blank'>
